@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>নার্সারি বাগান</title>
+<style>
+body{font-family:Arial;margin:0;background:#f0f8ef;text-align:center}
+header{background:#168044;color:white;padding:25px}
+section{padding:20px}
+.card{background:white;margin:15px auto;padding:20px;border-radius:12px;max-width:350px}
+button{background:#168044;color:white;padding:12px 20px;border:0;border-radius:8px}
+</style>
+</head>
+<body>
+<header>
+<h1>🌱 নার্সারি বাগান</h1>
+<p>আপনার পছন্দের গাছ এখন অনলাইনে</p>
+</header>
+<section>
+<h2>আমাদের গাছসমূহ</h2>
+<div class="card">
+<h3>🌺 ফুলের চারা</h3>
+<p>মূল্য: ৫০ টাকা থেকে</p>
+</div>
+<div class="card">
+<h3>🍋 ফলের চারা</h3>
+<p>মূল্য: ১০০ টাকা থেকে</p>
+</div>
+<div class="card">
+<h3>🪴 ইনডোর গাছ</h3>
+<p>মূল্য: ১৫০ টাকা থেকে</p>
+</div>
+<h2>যোগাযোগ করুন</h2>
+<p>ঠিকানা: মিরপুর ১৩, ঢাকা</p>
+<p>মোবাইল: 01853716311</p>
+<a href="https://wa.me/8801853716311">
+<button>WhatsApp-এ অর্ডার করুন</button>
+</a>
+</section>
+</body>
+</html>
